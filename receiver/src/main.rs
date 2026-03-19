@@ -46,7 +46,6 @@ fn main() {
                                         println!("Error {:?}",e.to_string())
                                     },
                                 }
-                                
                             }
                         },
                         Err(e) => {

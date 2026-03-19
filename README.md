@@ -17,3 +17,5 @@ Start the receiver first, then the publisher:
 cd receiver && cargo run
 cd publisher && cargo run
 ```
+## Credit
+Based on [Implementing Redis Pub/Sub in Rust](https://medium.com/@aniketsuryawanshixz1/implementing-redis-pub-sub-in-rust-81d6c6dae1ec) by Aniket Suryawanshi.
